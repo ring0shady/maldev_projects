@@ -97,6 +97,7 @@ ProcShellcodeExec.exe <Process Name>
 [i] Executing Payload ... [+] DONE !
 [#] Press <Enter> To Quit ...
 ```
+<img width="2372" height="1164" alt="image" src="https://github.com/user-attachments/assets/87e1af6a-38dd-41db-8b39-7cc0c0edbe2e" />
 
 > **Note:** If the target process is not running, the tool reports:
 > ```
@@ -228,11 +229,8 @@ This produces a raw shellcode file that can be embedded into the injector, encry
 
 ---
 
-## Credits
 
-- **Concept:** Classic Windows Process Shellcode Injection
-- **Tool:** ProcShellcodeExec
-- **Educational Resource:** Maldev Academy
+
 
 ---
 
