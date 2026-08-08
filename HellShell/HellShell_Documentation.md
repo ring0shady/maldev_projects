@@ -26,7 +26,7 @@ To use HellShell, download the source code and compile it manually. Ensure the b
 
 ```
                     ###########################################################
-                    # HellShell - Designed By MalDevAcademy @NUL0x4C | @mrd0x #
+                    # HellShell - 
                     ###########################################################
 
 [!] Usage: HellShell.exe <Input Payload FileName> <Enc/Obf *Option*>
@@ -91,11 +91,4 @@ The image below shows HellShell being used to encrypt the payload using the RC4 
 
 ---
 
-## Credits
 
-- **Tool:** HellShell
-- **Authors:** MalDevAcademy — [@NUL0x4C](https://twitter.com/NUL0x4C) | [@mrd0x](https://twitter.com/mrd0x)
-
----
-
-*This documentation is for educational and authorized red team research purposes only.*
