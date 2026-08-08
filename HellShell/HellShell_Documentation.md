@@ -91,4 +91,7 @@ The image below shows HellShell being used to encrypt the payload using the RC4 
 
 ---
 
+<img width="1858" height="1028" alt="image" src="https://github.com/user-attachments/assets/8a1dfc92-f2d4-402a-972f-412e438570b1" />
+<img width="1884" height="899" alt="image" src="https://github.com/user-attachments/assets/cba05028-105a-44f5-9ba6-6c299f7663fa" />
+
 
