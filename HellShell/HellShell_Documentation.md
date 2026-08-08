@@ -89,6 +89,7 @@ The image below shows HellShell being used to encrypt the payload using the RC4 
 | `rc4` | Encryption | RC4-encrypted byte array + Key |
 | `xor` | Encryption | XOR-encrypted byte array + Key |
 
+## Take the output .c file and then compile it with visual studio then run it 
 ---
 
 <img width="1858" height="1028" alt="image" src="https://github.com/user-attachments/assets/8a1dfc92-f2d4-402a-972f-412e438570b1" />
