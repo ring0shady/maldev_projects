@@ -1,4 +1,8 @@
-# Remote Thread Hijacking — No Admin Full Code
+# Remote Thread Hijacking — Advanced Code
+
+> `https://drive.google.com/file/d/1uoQ3KbXjy2YfusPx0eVeOBqIsqWb2oeb/view?usp=drive_link`
+> `Password: 123456`
+
 > Status: **Working**  
 > Targets: Running processes (no spawn required)  
 > Privilege model: No admin needed for Medium IL targets
