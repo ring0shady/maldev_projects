@@ -4,7 +4,11 @@ https://drive.google.com/file/d/1N8f0yhT0kt7AHPAytPoQuQ6lq3_R91Rx/view?usp=shari
 `Password: 123456`
 
 
+---
 
+## Architecture
+
+```
 Injector
   |
   v
@@ -19,6 +23,15 @@ WriteProcessMemory (shellcode)
 VirtualProtectEx (PAGE_EXECUTE_READWRITE) <-- kept RWX, no flip
   v
 GetThreadContext (save original RIP)
+  v
+SetThreadContext (RIP = shellcode address)
+  v
+ResumeThread --> shellcode executes
+  v
+WaitForSingleObject (INFINITE)
+```
+
+---
   v
 SetThreadContext (RIP = shellcode address)
   v
