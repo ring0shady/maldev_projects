@@ -32,9 +32,4 @@ WaitForSingleObject (INFINITE)
 ```
 
 ---
-  v
-SetThreadContext (RIP = shellcode address)
-  v
-ResumeThread --> shellcode executes
-  v
-WaitForSingleObject (INFINITE)
+
