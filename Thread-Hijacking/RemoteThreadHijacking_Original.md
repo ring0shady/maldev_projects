@@ -1,7 +1,7 @@
 # Remote Thread Hijacking — Original Code
-> Source: MalDevAcademy — Module 36  
-> Author: @NUL0x4C | @mrd0x  
-> Status: **Working**
+
+`https://drive.google.com/file/d/1N8f0yhT0kt7AHPAytPoQuQ6lq3_R91Rx/view?usp=sharing`
+`password: 123456`
 
 ---
 
